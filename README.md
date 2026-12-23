@@ -1,0 +1,1 @@
+# Dual-Rotor-Starter-Mechanism-for-D-Type-Darrieus-VAWT-based-on-Magnus-Effect
